@@ -35,19 +35,23 @@
 *** graphviz/dot
 
 ** 执行代码
-#+BEGIN_SRC org
 *** 执行emace-lisp
+```
 #+begin_src emacs-lisp
 (message "Hello YBX")
 #+end_src
+```
 
 *** 执行C语言
+```
 #+BEGIN_SRC C
   printf("Hello world\n");
 #+END_SRC
+```
 
 *** 执行python
 **** 返回值的形式
+```
 #+begin_src python
   def my_sum(r):
     sum = 0
@@ -60,6 +64,7 @@
 
 #+RESULTS:
 : 4950
+```
 
 **** 输出结果
 #+BEGIN_SRC python :results output
@@ -70,8 +75,7 @@ print(s )
 
 #+RESULTS:
 : 1679150218.093725
-
-#+END_SRC
+```
 
 ** 导出
 *** 导出pdf的配置
