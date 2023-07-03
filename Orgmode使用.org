@@ -78,6 +78,13 @@ print(s )
 : 1679150218.093725
 ```
 
+** 数学笔记
+[[https://orgmode.org/worg/org-tutorials/org-latex-preview.html][org-latex-preview]]
+|  快捷键             |    功能          |
+|C-c C-x C-l         | 在当前位置转换    |
+|C-u C-c C-x C-l     | 在子树范围转换    |
+|C-u C-u C-c C-x C-l | 在所有的buffer转换|
+
 ** 导出
 *** 导出pdf的配置
 #+BEGIN_SRC org
