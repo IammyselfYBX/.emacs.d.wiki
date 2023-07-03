@@ -48,6 +48,26 @@
 #+BEGIN_SRC C
   printf("Hello world\n");
 #+END_SRC
+
+#+begin_src C :results output
+  #include <stdio.h>
+  int main(int argc, char *argv[])
+  {
+    printf("Hello world\n");
+      return 0;
+  }
+
+#+end_src
+```
+*** 执行 C++
+```
+#+begin_src C++ :includes <iostream> :results output
+  using namespace std;
+  cout << "Hello world!\n";
+#+end_src
+
+#+RESULTS:
+: Hello world!
 ```
 
 *** 执行python
